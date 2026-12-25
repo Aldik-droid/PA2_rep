@@ -1,0 +1,3 @@
+{"name":"a11y-auditor-poc","private":true,"type":"module",
+ "scripts":{"test":"node --experimental-strip-types --test test/*.test.ts","experiment":"node --experimental-strip-types src/experiment.ts"},
+ "dependencies":{"playwright":"1.63.0","axe-core":"4.10.3"}}
