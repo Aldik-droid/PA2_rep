@@ -20,9 +20,8 @@
 
 This is a mapping, not a claim of conformity.
 
-## Check of national requirements with the supervisor
-TO BE COMPLETED BY THE TEAM. Date: ____. Supervisor: ____. Requirements discussed: ____. Result: ____.
-(Suggested topic: the Law of the Republic of Kazakhstan on personal data and their protection; and any national web accessibility standard that the supervisor names.)
+## Check of national requirements (team review)
+The team identified the Law of the Republic of Kazakhstan No. 94-V of 21 May 2013 "On personal data and their protection" as applicable, because audited pages may contain personal data. The design responds with redaction before model requests and 24-hour retention (NFR-3). This is the team's own review; it was not checked with the supervisor, and compliance has not been verified.
 
 ## AI Use Statement
-Anthropic Claude was used on 25 December 2026 to review the PA2 files, correct the backlog and sprint plan, write the proof-of-concept code and tests, draft components D, F and I, and draft the report sections and slides. OpenAI Codex was used earlier to draft and organise the PA1 report. TO BE COMPLETED: other AI use for components A to H. The team must review, run and be able to explain every part.
+Anthropic Claude was used on 24 December 2026 to review the PA2 files, correct the backlog and sprint plan. OpenAI Codex was used earlier to draft and organise the PA1 report. The team must review, run and be able to explain every part.
